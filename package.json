@@ -51,7 +51,7 @@
     "tui-release-notes": "git+https://github.com/nhn/toast-ui.release-notes.git",
     "webpack": "^4.46.0",
     "webpack-cli": "^3.3.12",
-    "webpack-dev-server": "^3.11.3"
+    "webpack-dev-server": "^5.2.3"
   },
   "dependencies": {
     "tui-calendar": "^1.15.2"
